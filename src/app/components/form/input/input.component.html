@@ -1,0 +1,9 @@
+<div class="">
+  <label>{{ label() }}:</label>
+  <input
+    class="border-radius border-solid p-small m-small"
+    type="number"
+    [value]="value()"
+    (input)="onInput($event)"
+  >
+</div>

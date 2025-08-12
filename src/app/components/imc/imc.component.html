@@ -1,0 +1,23 @@
+<div class="flex align-center column">
+  <h1 class="primary">IMC</h1>
+  <p>Share your data:</p>
+  <app-input
+    id="input-weight"
+    label="Weight"
+    [value]="imcModel.weight"
+    (valueChange)="imcModel.weight = $event"
+  />
+  <app-input
+    id="input-height"
+    label="Height"
+    [value]="imcModel.height"
+    (valueChange)="imcModel.height = $event"
+  />
+  <app-button
+    title="Submit"
+    (action)="onSubmit()"
+  />
+  @if (showResult) {
+    <div id="imc-result">Result: {{imcResult}}</div>
+  }
+</div>
